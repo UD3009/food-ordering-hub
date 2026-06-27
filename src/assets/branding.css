@@ -1,0 +1,7 @@
+/* Global branding tokens — imported where brand styling is needed.
+   Kept separate from index.css so palette tweaks live in one place. */
+:root {
+  --brand-ember: #ff6b35;
+  --brand-crust: #f0c674;
+  --brand-ink: #0a0a0b;
+}
